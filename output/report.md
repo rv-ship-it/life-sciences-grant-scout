@@ -1,11 +1,11 @@
-# Grant Scout Report -- 2026-12-07
+# Grant Scout Report -- 2026-12-15
 
 ## Summary
 
 - **Total**: 1017 opportunities across 7 sources
 - **High priority**: 0 opportunities
-- **Startup-eligible**: 319
-- **Consortium-eligible**: 60
+- **Startup-eligible**: 324
+- **Consortium-eligible**: 69
 
 ## Top Opportunities
 
@@ -169,42 +169,42 @@
 - NIEHS Worker Training Program&rsquo;s SBIR E-Learning for HAZMAT and Emergency Response (R43/R44 Clinical Trial Not Allowed) (TEMP-30794)...
 - [View full announcement](https://www.grants.gov/search-results-detail/358912)
 
-### 21. BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed) **[STARTUP]**
+### 21. Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional) **[STARTUP]** **[CONSORTIUM]**
 - **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2028-10-13
-- **Startup eligible**: Yes | **Consortium**: No
+- **Deadline**: 2027-02-10
+- **Startup eligible**: Yes | **Consortium**: Yes
 - **Topics**: None
-- BRAIN Initiative: Brain Behavior Quantification and Synchronization &ndash; Transformative Research on Behavior at the Organismal Level (U01 Clinical Trial Not Allowed) (RFA-DA-28-014)...
-- [View full announcement](https://www.grants.gov/search-results-detail/361205)
+- Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional) (RFA-AA-28-008)...
+- [View full announcement](https://www.grants.gov/search-results-detail/358940)
 
-### 22. NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed) **[STARTUP]**
+### 22. Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional) **[STARTUP]**
 - **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2027-02-09
+- **Deadline**: 2029-09-25
 - **Startup eligible**: Yes | **Consortium**: No
 - **Topics**: None
-- NIH Blueprint Initiative: Tools for Germline Gene Editing in the Nervous System (U01 Clinical Trial Not Allowed) (RFA-DA-28-015)...
-- [View full announcement](https://www.grants.gov/search-results-detail/362313)
+- Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional) (PAR-28-044)...
+- [View full announcement](https://www.grants.gov/search-results-detail/361439)
 
-### 23. Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed) **[STARTUP]**
+### 23. Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional) **[STARTUP]** **[CONSORTIUM]**
 - **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2029-10-15
-- **Startup eligible**: Yes | **Consortium**: No
+- **Deadline**: 2027-02-10
+- **Startup eligible**: Yes | **Consortium**: Yes
 - **Topics**: None
-- Ancillary Studies to Ongoing Clinical Projects (RP1 Clinical Trial Not Allowed) (PAR-28-102)...
-- [View full announcement](https://www.grants.gov/search-results-detail/359073)
+- Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional) (RFA-AA-28-009)...
+- [View full announcement](https://www.grants.gov/search-results-detail/358941)
 
-### 24. NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed) **[STARTUP]**
+### 24. Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional) **[STARTUP]**
 - **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2029-02-15
+- **Deadline**: 2027-02-19
 - **Startup eligible**: Yes | **Consortium**: No
 - **Topics**: None
-- NCI Research Specialist Award for Core and Laboratory-based Scientists (R50 Clinical Trial Not Allowed) (PAR-28-069)...
-- [View full announcement](https://www.grants.gov/search-results-detail/362276)
+- Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional) (RFA-LM-28-003)...
+- [View full announcement](https://www.grants.gov/search-results-detail/361282)
 
-### 25. NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional) **[STARTUP]**
+### 25. Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed) **[STARTUP]**
 - **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2030-05-30
+- **Deadline**: 2027-02-19
 - **Startup eligible**: Yes | **Consortium**: No
 - **Topics**: None
-- NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional) (RFA-DK-28-112)...
-- [View full announcement](https://www.grants.gov/search-results-detail/363052)
+- Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed) (RFA-LM-28-002)...
+- [View full announcement](https://www.grants.gov/search-results-detail/361284)
