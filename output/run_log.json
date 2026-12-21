@@ -1,20 +1,20 @@
 {
-  "started_at": "2026-12-15T04:41:23.478533",
+  "started_at": "2026-12-21T17:41:24.987319",
   "sources": {
     "NIH Guide": {
       "fetched": 1,
       "status": "ok"
     },
     "SBIR/STTR": {
-      "fetched": 352,
+      "fetched": 351,
       "status": "ok"
     },
     "Grants.gov": {
-      "fetched": 1089,
+      "fetched": 1095,
       "status": "ok"
     },
     "EU Funding Portal": {
-      "fetched": 160,
+      "fetched": 155,
       "status": "ok"
     },
     "Grand Challenges": {
@@ -38,7 +38,7 @@
       "status": "ok"
     },
     "March of Dimes": {
-      "fetched": 6,
+      "fetched": 0,
       "status": "ok"
     },
     "Crohn's & Colitis Foundation": {
@@ -47,9 +47,9 @@
     }
   },
   "errors": [],
-  "expired_removed": 134,
-  "completed_at": "2026-12-15T04:50:33.882210",
-  "total_opportunities": 1017,
+  "expired_removed": 129,
+  "completed_at": "2026-12-21T17:52:29.361951",
+  "total_opportunities": 1016,
   "high_priority_count": 0,
-  "startup_eligible_count": 324
+  "startup_eligible_count": 328
 }

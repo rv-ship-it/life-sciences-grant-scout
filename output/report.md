@@ -1,11 +1,11 @@
-# Grant Scout Report -- 2026-12-15
+# Grant Scout Report -- 2026-12-21
 
 ## Summary
 
-- **Total**: 1017 opportunities across 7 sources
+- **Total**: 1016 opportunities across 6 sources
 - **High priority**: 0 opportunities
-- **Startup-eligible**: 324
-- **Consortium-eligible**: 69
+- **Startup-eligible**: 328
+- **Consortium-eligible**: 63
 
 ## Top Opportunities
 
@@ -57,13 +57,13 @@
 - The NIDDK Inflammatory Bowel Disease Genetics Consortium (IBDGC) Genomic Research Centers (U01 Clinical Trial Optional) (RFA-DK-28-212)...
 - [View full announcement](https://www.grants.gov/search-results-detail/360621)
 
-### 7. Notice of Early Expiration of PAR-27-082, "NIAID Investigator Initiated Program Project Applications (P01 Clinical Trial Not Allowed)"
+### 7. Users Are Not Permitted to Connect to the eRA System from Designated Countries of Concern
 - **Score**: 0.0/100 | **Source**: NIH Guide | **Agency**: NIH
 - **Deadline**: Rolling/TBD
 - **Startup eligible**: No | **Consortium**: No
 - **Topics**: None
-- Notice NOT-AI-27-001 from the NIH Guide for Grants and Contracts...
-- [View full announcement](http://grants.nih.gov/grants/guide/notice-files/NOT-AI-27-001.html)
+- Notice NOT-OD-27-020 from the NIH Guide for Grants and Contracts...
+- [View full announcement](http://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-020.html)
 
 ### 8. Small Business Transition Grant for New Entrepreneurs (Parent R43/R44 Clinical Trial Optional) **[STARTUP]**
 - **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
@@ -169,42 +169,42 @@
 - NIEHS Worker Training Program&rsquo;s SBIR E-Learning for HAZMAT and Emergency Response (R43/R44 Clinical Trial Not Allowed) (TEMP-30794)...
 - [View full announcement](https://www.grants.gov/search-results-detail/358912)
 
-### 21. Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional) **[STARTUP]** **[CONSORTIUM]**
-- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2027-02-10
+### 21. Healthy Tomorrows Partnership for Children Program (HTPCP) **[STARTUP]** **[CONSORTIUM]**
+- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-HRSA
+- **Deadline**: 2027-02-15
 - **Startup eligible**: Yes | **Consortium**: Yes
 - **Topics**: None
-- Limited Competition for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Research Project Sites  (U01 Clinical Trials Optional) (RFA-AA-28-008)...
-- [View full announcement](https://www.grants.gov/search-results-detail/358940)
+- Healthy Tomorrows Partnership for Children Program (HTPCP) (HRSA-27-033)...
+- [View full announcement](https://www.grants.gov/search-results-detail/363533)
 
-### 22. Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional) **[STARTUP]**
+### 22. Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed) **[STARTUP]**
+- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
+- **Deadline**: 2027-05-28
+- **Startup eligible**: Yes | **Consortium**: No
+- **Topics**: None
+- Limited Competition: John Lewis NIMHD Research Endowment Program (S21 Clinical Trial Not Allowed) (RFA-MD-28-001)...
+- [View full announcement](https://www.grants.gov/search-results-detail/363826)
+
+### 23. Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center **[STARTUP]**
+- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-HRSA
+- **Deadline**: 2027-01-26
+- **Startup eligible**: Yes | **Consortium**: No
+- **Topics**: None
+- Alliance for Innovation on Maternal Health (AIM) Technical Assistance Center (HRSA-27-027)...
+- [View full announcement](https://www.grants.gov/search-results-detail/363532)
+
+### 24. The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE) **[STARTUP]**
+- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-HRSA
+- **Deadline**: 2027-02-16
+- **Startup eligible**: Yes | **Consortium**: No
+- **Topics**: None
+- The Home Visiting Research, Improvement, Sustainability and Evaluation Center (HV-RISE) (HRSA-27-023)...
+- [View full announcement](https://www.grants.gov/search-results-detail/363523)
+
+### 25. National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional) **[STARTUP]**
 - **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
 - **Deadline**: 2029-09-25
 - **Startup eligible**: Yes | **Consortium**: No
 - **Topics**: None
-- Cancer Center Support Grants (CCSGs) for NCI-designated Cancer Centers (P30 Clinical Trial Optional) (PAR-28-044)...
-- [View full announcement](https://www.grants.gov/search-results-detail/361439)
-
-### 23. Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional) **[STARTUP]** **[CONSORTIUM]**
-- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2027-02-10
-- **Startup eligible**: Yes | **Consortium**: Yes
-- **Topics**: None
-- Single Source for the Continuation of the National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA) Administrative Resource (U24 Clinical Trials Optional) (RFA-AA-28-009)...
-- [View full announcement](https://www.grants.gov/search-results-detail/358941)
-
-### 24. Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional) **[STARTUP]**
-- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2027-02-19
-- **Startup eligible**: Yes | **Consortium**: No
-- **Topics**: None
-- Network of the National Library of Medicine Coordinating Center (U24 Clinical Trial Optional) (RFA-LM-28-003)...
-- [View full announcement](https://www.grants.gov/search-results-detail/361282)
-
-### 25. Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed) **[STARTUP]**
-- **Score**: 0.0/100 | **Source**: SBIR/STTR | **Agency**: HHS-NIH11
-- **Deadline**: 2027-02-19
-- **Startup eligible**: Yes | **Consortium**: No
-- **Topics**: None
-- Network of the National Library of Medicine Regional Medical Libraries (UG4 Clinical Trial Not Allowed) (RFA-LM-28-002)...
-- [View full announcement](https://www.grants.gov/search-results-detail/361284)
+- National Centers for Biomedical Imaging and Bioengineering (NCBIB) (P41 Clinical Trials Optional) (PAR-28-096)...
+- [View full announcement](https://www.grants.gov/search-results-detail/362722)
