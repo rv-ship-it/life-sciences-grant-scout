@@ -1,20 +1,20 @@
 {
-  "started_at": "2026-12-21T17:41:24.987319",
+  "started_at": "2026-12-28T18:44:49.201642",
   "sources": {
     "NIH Guide": {
-      "fetched": 1,
+      "fetched": 4,
       "status": "ok"
     },
     "SBIR/STTR": {
-      "fetched": 351,
+      "fetched": 350,
       "status": "ok"
     },
     "Grants.gov": {
-      "fetched": 1095,
+      "fetched": 1092,
       "status": "ok"
     },
     "EU Funding Portal": {
-      "fetched": 155,
+      "fetched": 146,
       "status": "ok"
     },
     "Grand Challenges": {
@@ -47,9 +47,9 @@
     }
   },
   "errors": [],
-  "expired_removed": 129,
-  "completed_at": "2026-12-21T17:52:29.361951",
-  "total_opportunities": 1016,
+  "expired_removed": 122,
+  "completed_at": "2026-12-28T18:55:09.496576",
+  "total_opportunities": 1017,
   "high_priority_count": 0,
   "startup_eligible_count": 328
 }
